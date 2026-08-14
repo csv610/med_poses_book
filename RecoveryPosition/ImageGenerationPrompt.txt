@@ -1,0 +1,13 @@
+Use case: scientific-educational
+Asset type: medical textbook illustration for a LaTeX article
+Primary request: Create a clear, clinically accurate educational illustration of the recovery position.
+Scene/backdrop: clean neutral light background, uncluttered clinical textbook presentation
+Subject: one adult patient lying on their side in the stable recovery position, upper knee bent forward for stability, lower arm extended, upper hand supporting the cheek, face turned slightly downward so the airway is open; a small folded blanket or mat beneath the head and body for comfort
+Style/medium: polished medical instructional illustration, anatomically respectful, semi-realistic but diagrammatic, crisp contours, high resolution
+Composition/framing: horizontal landscape composition, full body visible, centered with generous margins, suitable for a half-page figure; show the posture clearly from a slightly elevated side view
+Lighting/mood: even soft studio lighting, calm and professional
+Color palette: muted hospital blues, teal, white, and natural skin tones; strong contrast between patient and background
+Materials/textures: simple clean clothing and fabric mat, minimal texture
+Text (verbatim): ""
+Constraints: non-graphic, no injury, no blood, no distress, no medical equipment obscuring the posture, preserve correct limb placement and airway orientation
+Avoid: extra people, duplicate limbs, distorted anatomy, explicit labels, arrows, text, watermark, logo, dramatic shadows

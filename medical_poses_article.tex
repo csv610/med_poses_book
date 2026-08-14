@@ -6,6 +6,7 @@
 \usepackage{lmodern}
 \usepackage{microtype}
 \usepackage{enumitem}
+\usepackage{graphicx}
 \usepackage{hyperref}
 \usepackage{xcolor}
 
@@ -22,6 +23,15 @@
 \author{}
 \date{}
 
+\newcommand{\posefigure}[3]{%
+  \begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.9\textwidth]{#1}
+    \caption{#2}
+    \label{#3}
+  \end{figure}%
+}
+
 \begin{document}
 
 \maketitle
@@ -37,68 +47,89 @@ The position is selected jointly by the surgical and anesthesia teams and may be
 \section{Common Positions and Their Uses}
 
 \subsection{Supine}
+\posefigure{Supine/Supine.png}{Supine position.}{fig:supine}
 
 In the supine position, the patient lies on the back with the head and neck aligned and the arms placed so that the shoulders, elbows, and wrists are protected. It is widely used for procedures on the anterior body, including many abdominal, vascular, cardiac, breast, orthopedic, and head-and-neck operations. It is also a starting position for induction of anesthesia and for turning the patient into another position.
 
 \subsection{Fowler and Semi-Fowler}
+\posefigure{Fowler/Fowler.png}{Fowler and semi-Fowler positions.}{fig:fowler}
 
 Fowler positioning elevates the head and upper torso while the patient remains largely supine; the exact angle varies. It is useful for selected head-and-neck, shoulder, and upper-chest procedures and for patients who breathe more comfortably with the torso elevated. Pillows or table articulation should prevent sliding and excessive hip or lumbar strain. Fowler positioning is a clinical position, while the beach-chair position is a more upright operating-room variation with dedicated support.
 
 \subsection{Beach-Chair}
+\posefigure{BeachChair/BeachChair.png}{Beach-chair position.}{fig:beach-chair}
 
 The beach-chair position places the patient in a supported seated or semi-seated posture, commonly with the hips and knees flexed. It is especially associated with shoulder arthroscopy, rotator-cuff repair, shoulder arthroplasty, and some procedures involving the cervical spine or posterior cranial region. The team must maintain head and neck alignment, protect the heels and other pressure points, secure the patient against sliding, and account for the vertical difference between the brain and the blood-pressure transducer because cerebral perfusion can be affected.
 
 \subsection{Prone}
+\posefigure{Prone/Prone.png}{Prone position.}{fig:prone}
 
 Prone means lying face down. The chest and pelvis are supported while the abdomen is kept free when appropriate, and the head, neck, arms, eyes, and pressure points are carefully protected. Common uses include posterior spinal decompression or fusion, posterior cranial procedures, surgery on the back and buttocks, and selected anorectal or lower-limb operations. Turning to prone requires coordinated airway and line management, and prolonged cases require ongoing checks for pressure, nerve, eye, and respiratory complications.
 
 \subsection{Wilson Frame}
+\posefigure{WilsonFrame/WilsonFrame.png}{Wilson-frame setup.}{fig:wilson-frame}
 
 The Wilson frame is a specialized prone setup in which padded supports under the chest and pelvis create space beneath the abdomen and gently flex the lumbar spine. It is commonly used for posterior lumbar spinal procedures such as decompression and fusion. The frame must be sized and padded correctly, with the abdomen free from harmful compression and the eyes, face, shoulders, elbows, knees, and genital structures protected.
 
 \subsection{Jackknife}
+\posefigure{Jackknife/Jackknife.png}{Jackknife position.}{fig:jackknife}
 
 In the jackknife position, the patient is prone and the operating table is flexed at the hips, elevating the pelvis relative to the chest and legs. It is commonly used for anorectal and perianal surgery, pilonidal or sacral procedures, and selected posterior spinal operations. The position improves access to the operative region but increases the importance of airway security, padding, ventilation assessment, and protection against sliding or pressure injury.
 
 \subsection{Lateral Decubitus}
+\posefigure{Lateral/Lateral.png}{Lateral decubitus position.}{fig:lateral-decubitus}
 
 The lateral position places the patient on one side, with the dependent shoulder and hip aligned and the upper limbs and legs supported. It is used for thoracic and pulmonary surgery, some kidney and adrenal procedures, lateral spine surgery, hip surgery, and selected shoulder operations. The dependent ear, eye, shoulder, arm, fibular head, knee, and ankle need protection; the chest and pelvis must be stabilized without restricting ventilation.
 
 \subsection{Kidney Position}
+\posefigure{Kidney/Kidney.png}{Kidney position.}{fig:kidney}
 
 The kidney position is a modified lateral position in which the table is flexed at the waist to elevate the flank. The operative side is usually uppermost. It provides exposure to the kidney, adrenal gland, retroperitoneum, and flank, and may be used for open or minimally invasive renal and retroperitoneal surgery. The team must reassess pressure on the dependent shoulder and hip, maintain ventilation, and avoid excessive table flexion or nerve stretch.
 
 \subsection{Lithotomy}
+\posefigure{Lithotomy/Lithotomy.png}{Dorsal lithotomy position.}{fig:lithotomy}
 
 In dorsal lithotomy, the patient is supine with both hips and knees flexed and the legs elevated in padded supports. It is frequently used for gynecologic procedures, transurethral and other urologic procedures, cystoscopy, transperineal procedures, and colorectal or anal surgery. Both legs should be raised and lowered together when possible, with attention to hip range of motion, the common peroneal nerve, heel support, limb perfusion, and the duration of elevation. Lithotomy is particularly associated with positioning-related lower-limb compartment syndrome in prolonged or high-risk cases.
 
 \subsection{Lloyd--Davies}
+\posefigure{LloydDavies/LloydDavies.png}{Lloyd--Davies position.}{fig:lloyd-davies}
 
 Lloyd--Davies is a modified lithotomy position, often combined with a head-down table tilt, with the legs elevated and abducted to expose the pelvis and perineum. It is common in colorectal and pelvic surgery, including rectal resection, pelvic dissection, and some gynecologic procedures. The exact leg-support angle and degree of Trendelenburg are individualized. Padding, symmetric leg placement, secure positioning, and periodic assessment are essential.
 
 \subsection{Trendelenburg}
+\posefigure{Trendelenburg/Trendelenburg.png}{Trendelenburg position.}{fig:trendelenburg}
 
 Trendelenburg is a supine tilt in which the head is lower than the feet. It can move abdominal contents away from the pelvis and is therefore commonly used, often temporarily or in a steep form, during laparoscopic and robotic pelvic procedures such as gynecologic, urologic, and colorectal surgery. It may affect respiratory mechanics, venous pressure, facial or airway edema, ocular pressure, and the risk of sliding or nerve injury. The smallest effective angle and shortest practical duration should be used according to the clinical plan.
 
 \subsection{Reverse Trendelenburg}
+\posefigure{ReverseTrendelenburg/ReverseTrendelenburg.png}{Reverse Trendelenburg position.}{fig:reverse-trendelenburg}
 
 Reverse Trendelenburg tilts the patient supine with the head higher than the feet. It may improve access to the upper abdomen and reduce cephalad pressure from abdominal contents during selected upper-abdominal, bariatric, laparoscopic, and hepatobiliary procedures; it is also used in some head, neck, and shoulder operations. Because the patient can slide toward the foot of the table, secure support and careful protection of the heels and sacrum are important. Hemodynamic and respiratory effects must be monitored.
 
 \subsection{Fracture Table}
+\posefigure{FractureTable/FractureTable.png}{Fracture-table position.}{fig:fracture-table}
 
 The fracture-table position is a supine orthopedic setup using a radiolucent table, a padded perineal post, and controlled traction. It is commonly used for intramedullary nailing of femoral shaft or proximal femur fractures and for selected hip fracture fixation. The pelvis must be centered and stable, traction must be appropriate to the case, and the perineum, genital structures, nerves, and pressure points must be protected. The setup is adjusted for imaging access and the specific fracture pattern.
 
 \subsection{Knee-Chest}
+\posefigure{KneeChest/KneeChest.png}{Knee-chest position.}{fig:knee-chest}
 
 In knee-chest positioning, the patient’s chest and knees bear weight on padded supports while the hips are flexed and elevated. It may be used for selected posterior spinal procedures, examinations, and anorectal or sacral procedures. The abdomen should not be compressed, the head and neck should remain neutral, and the team should monitor ventilation, circulation, pressure points, and the risk of sliding.
 
 \subsection{Knee-Elbow}
+\posefigure{KneeElbow/KneeElbow.png}{Knee-elbow position.}{fig:knee-elbow}
 
 The knee-elbow position is a related kneeling posture in which the knees and elbows are supported and the hips are elevated. It may be used for selected spinal or posterior procedures and for some examinations where posterior access is required. Because the position can place stress on the shoulders, elbows, knees, and lumbar spine, it requires generous padding and careful assessment of the patient’s range of motion and physiologic tolerance.
 
 \subsection{Sims}
+\posefigure{Sim/Sim.png}{Sims position.}{fig:sims}
 
 Sims position is a semi-prone, side-lying posture: the lower arm is placed behind the body, the upper hip and knee are flexed, and the trunk is rotated partly toward the bed. It is used mainly for bedside examinations and procedures such as rectal examination, suppository or enema administration, and some patient-care activities. It can also provide access for selected perineal or sacral procedures. The dependent shoulder, hip, knee, and ankle should be supported, and the airway must remain accessible.
+
+\subsection{Recovery Position}
+\posefigure{RecoveryPosition/recovery_position.png}{Illustration of the stable recovery position.}{fig:recovery-position}
+
+The recovery position is a stable lateral, semi-prone position used for an unresponsive patient who is breathing normally and does not require immediate cardiopulmonary resuscitation. The posture helps keep the airway open and allows fluids to drain from the mouth, while the head is positioned to maintain airway access. It is not a substitute for assessment, monitoring, or emergency treatment; breathing must be checked continuously, and suspected spinal injury or other trauma requires appropriate precautions while the airway is managed.
 
 \section{General Safety Principles}
 
